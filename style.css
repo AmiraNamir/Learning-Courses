@@ -1,0 +1,159 @@
+body {
+    font-family: 'Cairo', sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    color: #1E3A8A;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+header {
+    background-color: #1E3A8A;
+    color: white;
+    padding: 20px 0;
+}
+
+header h1 {
+    text-align: center;
+    margin: 0;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    padding: 0;
+    margin-top: 10px;
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #60A5FA;
+}
+
+.hero {
+    background-color: #1E3A8A;
+    color: white;
+    padding: 100px 0;
+    text-align: center;
+}
+
+.hero .btn {
+    display: inline-block;
+    padding: 10px 25px;
+    margin: 10px;
+    background-color: #3B82F6;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.hero .btn:hover {
+    background-color: #60A5FA;
+    transform: scale(1.1);
+}
+
+.section-light {
+    background-color: #EFF6FF;
+    padding: 50px 0;
+}
+
+.section-dark {
+    background-color: #1E40AF;
+    color: white;
+    padding: 50px 0;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.courses-grid,
+.testimonials-grid,
+.instructors-grid {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.course,
+.testimonial,
+.instructor {
+    background-color: #3B82F6;
+    color: white;
+    padding: 20px;
+    margin: 10px;
+    border-radius: 10px;
+    flex: 1 1 250px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.course:hover,
+.instructor:hover {
+    background-color: #2563EB;
+    transform: translateY(-10px) scale(1.05);
+}
+
+.testimonial {
+    background-color: #60A5FA;
+}
+
+.instructor i {
+    margin-bottom: 10px;
+}
+
+footer {
+    background-color: #1E3A8A;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+}
+
+footer .social a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+footer .social a:hover {
+    color: #60A5FA;
+}
+
+.scroll-top {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background-color: #3B82F6;
+    color: white;
+    padding: 10px;
+    border-radius: 50%;
+    text-decoration: none;
+    font-size: 20px;
+    display: none;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+.scroll-top:hover {
+    background-color: #60A5FA;
+    transform: scale(1.2);
+}

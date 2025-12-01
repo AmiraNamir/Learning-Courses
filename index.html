@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learning & Courses Center</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>Learning & Courses Center</h1>
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#courses">Courses</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#testimonials">Testimonials</a></li>
+                    <li><a href="#instructors">Instructors</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="container">
+            <h2>Learn Any Skill Easily and Professionally</h2>
+            <p>We offer a variety of courses to develop your personal and professional skills.</p>
+            <a href="#courses" class="btn">Explore Courses</a>
+            <a href="#contact" class="btn">Get Started Now</a>
+        </div>
+    </section>
+
+    <section id="courses" class="section-light">
+        <div class="container">
+            <h2>Available Courses</h2>
+            <div class="courses-grid">
+                <div class="course">
+                    <i class="fas fa-pencil-ruler fa-3x"></i>
+                    <h3>UI/UX Design</h3>
+                    <p>Learn the basics of design and user experience professionally.</p>
+                    <p><strong>Duration:</strong> 6 weeks | <strong>Level:</strong> Beginner to Advanced</p>
+                </div>
+
+                <div class="course">
+                    <i class="fas fa-code fa-3x"></i>
+                    <h3>Web Development</h3>
+                    <p>HTML, CSS, JavaScript for building modern and attractive websites.</p>
+                    <p><strong>Duration:</strong> 8 weeks | <strong>Level:</strong> Beginner to Advanced</p>
+                </div>
+
+                <div class="course">
+                    <i class="fas fa-bullhorn fa-3x"></i>
+                    <h3>Digital Marketing</h3>
+                    <p>Online marketing strategies to reach more customers effectively.</p>
+                    <p><strong>Duration:</strong> 5 weeks | <strong>Level:</strong> Beginner to Intermediate</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="section-dark">
+        <div class="container">
+            <h2>About Us</h2>
+            <p>Our center aims to provide high-quality educational content with support and guidance to help students achieve their goals.</p>
+            <p>We have 10+ professional courses and over 500 students trained worldwide.</p>
+        </div>
+    </section>
+
+    <section id="testimonials" class="section-light">
+        <div class="container">
+            <h2>What Our Students Say</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial">
+                    <p>"This course helped me land my first web developer job!"</p>
+                    <h4>- Amira</h4>
+                </div>
+                <div class="testimonial">
+                    <p>"Amazing instructors and very practical lessons."</p>
+                    <h4>- Alaa</h4>
+                </div>
+                <div class="testimonial">
+                    <p>"I improved my design skills drastically thanks to the UI/UX course."</p>
+                    <h4>- Nada</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="instructors" class="section-light">
+        <div class="container">
+            <h2>Our Instructors</h2>
+
+            <div class="instructors-grid">
+
+                <div class="instructor">
+                    <i class="fas fa-user-tie fa-3x"></i>
+                    <h3>Mohamed Kareem</h3>
+                    <p>Senior Web Developer with 8+ years of experience in front-end and backend technologies.</p>
+                </div>
+
+                <div class="instructor">
+                    <i class="fas fa-user-tie fa-3x"></i>
+                    <h3>Sara Mostafa</h3>
+                    <p>Professional UI/UX Designer helping students build real-world, user-centered products.</p>
+                </div>
+
+                <div class="instructor">
+                    <i class="fas fa-user-tie fa-3x"></i>
+                    <h3>Ahmed Samir</h3>
+                    <p>Digital Marketing Specialist with expertise in ads management and analytics.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section-dark">
+        <div class="container">
+            <h2>Contact Us</h2>
+            <p>Email: info@learningcenter.com</p>
+            <p>Phone: 0123456789</p>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>© 2025 Learning & Courses Center</p>
+            <div class="social">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <a href="#home" class="scroll-top">⬆</a>
+
+    <script>
+        const scrollTopBtn = document.querySelector('.scroll-top');
+        window.addEventListener('scroll', () => {
+            if(window.scrollY > 300){
+                scrollTopBtn.style.display = 'block';
+            } else {
+                scrollTopBtn.style.display = 'none';
+            }
+        });
+    </script>
+
+</body>
+</html>
